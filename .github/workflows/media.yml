@@ -1,0 +1,48 @@
+# Keeps maeen-media in step for the Ma'een poster.
+# Runs ~5h40m, checking every 2 minutes, then starts its next run (GitHub's timer is often late;
+# the cron below only restarts the chain if it ever stops). Sunday after 01:00 UTC: weekly reset.
+name: Media sync
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "loop = keep syncing; once = one sync now; reset = weekly reset now"
+        default: loop
+        type: choice
+        options: [loop, once, reset]
+concurrency: media-${{ github.event.inputs.mode || 'loop' }}
+permissions:
+  contents: write
+  actions: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - name: Sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ github.event.inputs.mode || 'loop' }}
+        run: |
+          git config user.name "maeen-media"
+          git config user.email "actions@users.noreply.github.com"
+          case "$MODE" in
+            once)  tools/sync.sh ;;
+            reset) tools/reset.sh ;;
+            *)
+              end=$((SECONDS + 20400))
+              while [ $SECONDS -lt $end ]; do
+                git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD || true
+                if [ "$(date -u +%u)" = 7 ] && [ "$(date -u +%H)" -ge 1 ] && [ "$(cat .last-reset 2>/dev/null)" != "$(date -u +%F)" ]; then
+                  tools/sync.sh || true; tools/reset.sh || echo "reset failed"
+                fi
+                tools/sync.sh || echo "sync failed, retrying"
+                sleep 120
+              done
+              curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/${{ github.repository }}/actions/workflows/media.yml/dispatches" \
+                -d '{"ref":"main","inputs":{"mode":"loop"}}' ;;
+          esac
