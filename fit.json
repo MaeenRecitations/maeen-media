@@ -1,0 +1,1122 @@
+{
+ "2026-12-14-2pm.jpg": {
+  "words": 28,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2026-12-15-2pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-16-2pm.jpg": {
+  "words": 25,
+  "fits": true,
+  "af": 62,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1184.75,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-17-2pm.jpg": {
+  "words": 23,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-18-2pm.jpg": {
+  "words": 7,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-19-2pm.jpg": {
+  "words": 16,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1189.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-20-2pm.jpg": {
+  "words": 17,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-21-2pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-22-2pm.jpg": {
+  "words": 20,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1163.765625,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-23-2pm.jpg": {
+  "words": 16,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-24-2pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-25-2pm.jpg": {
+  "words": 19,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-26-2pm.jpg": {
+  "words": 19,
+  "fits": true,
+  "af": 64,
+  "ef": 31,
+  "lh": 1.7,
+  "bottom": 1227.078125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-27-2pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-28-2pm.jpg": {
+  "words": 6,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 821.390625,
+  "arLines": 1,
+  "fontsOK": true
+ },
+ "2026-12-29-2pm.jpg": {
+  "words": 26,
+  "fits": true,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1235.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2026-12-30-2pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-31-2pm.jpg": {
+  "words": 24,
+  "fits": true,
+  "af": 64,
+  "ef": 31,
+  "lh": 1.7,
+  "bottom": 1227.078125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-01-2pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-02-2pm.jpg": {
+  "words": 24,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1338.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-03-2pm.jpg": {
+  "words": 21,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-04-2pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-05-2pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1189.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-06-2pm.jpg": {
+  "words": 19,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-07-2pm.jpg": {
+  "words": 19,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-08-2pm.jpg": {
+  "words": 20,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-09-2pm.jpg": {
+  "words": 25,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-10-2pm.jpg": {
+  "words": 29,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-11-2pm.jpg": {
+  "words": 20,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1299.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-12-2pm.jpg": {
+  "words": 25,
+  "fits": true,
+  "af": 60,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1172,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-13-2pm.jpg": {
+  "words": 27,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1313.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-14-2pm.jpg": {
+  "words": 22,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-15-2pm.jpg": {
+  "words": 27,
+  "fits": true,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1224.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-16-2pm.jpg": {
+  "words": 28,
+  "fits": true,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1185.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-17-2pm.jpg": {
+  "words": 22,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1340.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-18-2pm.jpg": {
+  "words": 21,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.7,
+  "bottom": 1223.1875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-19-2pm.jpg": {
+  "words": 21,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-20-2pm.jpg": {
+  "words": 29,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1364.5625,
+  "arLines": 6,
+  "fontsOK": true
+ },
+ "2027-01-21-2pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-22-2pm.jpg": {
+  "words": 13,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-23-2pm.jpg": {
+  "words": 33,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1313.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-24-2pm.jpg": {
+  "words": 36,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1403.5625,
+  "arLines": 6,
+  "fontsOK": true
+ },
+ "2027-01-25-2pm.jpg": {
+  "words": 31,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-26-2pm.jpg": {
+  "words": 8,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-27-2pm.jpg": {
+  "words": 22,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1338.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-28-2pm.jpg": {
+  "words": 27,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-29-2pm.jpg": {
+  "words": 28,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-30-2pm.jpg": {
+  "words": 28,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-31-2pm.jpg": {
+  "words": 27,
+  "fits": true,
+  "af": 58,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1198.1875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-01-2pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-02-02-2pm.jpg": {
+  "words": 24,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1338.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-02-03-2pm.jpg": {
+  "words": 20,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-04-2pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-02-05-2pm.jpg": {
+  "words": 21,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1299.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-02-06-2pm.jpg": {
+  "words": 26,
+  "fits": true,
+  "af": 58,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1198.1875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-07-2pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-14-5pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-15-5pm.jpg": {
+  "words": 22,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-16-5pm.jpg": {
+  "words": 27,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2026-12-17-5pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-18-5pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-19-5pm.jpg": {
+  "words": 17,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1205.359375,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-20-5pm.jpg": {
+  "words": 28,
+  "fits": true,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1185.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-21-5pm.jpg": {
+  "words": 11,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-22-5pm.jpg": {
+  "words": 32,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1364.5625,
+  "arLines": 6,
+  "fontsOK": true
+ },
+ "2026-12-23-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2026-12-24-5pm.jpg": {
+  "words": 19,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-25-5pm.jpg": {
+  "words": 24,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2026-12-26-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-27-5pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-28-5pm.jpg": {
+  "words": 17,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-29-5pm.jpg": {
+  "words": 25,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1313.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2026-12-30-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2026-12-31-5pm.jpg": {
+  "words": 8,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 930.1875,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-01-5pm.jpg": {
+  "words": 13,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-02-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-03-5pm.jpg": {
+  "words": 15,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-04-5pm.jpg": {
+  "words": 13,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1013.375,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-05-5pm.jpg": {
+  "words": 11,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-06-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-07-5pm.jpg": {
+  "words": 25,
+  "fits": true,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1185.375,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-08-5pm.jpg": {
+  "words": 22,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-09-5pm.jpg": {
+  "words": 22,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-10-5pm.jpg": {
+  "words": 22,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-11-5pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-12-5pm.jpg": {
+  "words": 16,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-13-5pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-14-5pm.jpg": {
+  "words": 27,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1274.96875,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-15-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-16-5pm.jpg": {
+  "words": 16,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1080.578125,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-17-5pm.jpg": {
+  "words": 23,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1338.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-18-5pm.jpg": {
+  "words": 30,
+  "fits": false,
+  "af": 56,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1364.5625,
+  "arLines": 6,
+  "fontsOK": true
+ },
+ "2027-01-19-5pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-20-5pm.jpg": {
+  "words": 10,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-21-5pm.jpg": {
+  "words": 16,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-22-5pm.jpg": {
+  "words": 11,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-23-5pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-01-24-5pm.jpg": {
+  "words": 6,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 821.390625,
+  "arLines": 1,
+  "fontsOK": true
+ },
+ "2027-01-25-5pm.jpg": {
+  "words": 24,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1441.34375,
+  "arLines": 6,
+  "fontsOK": true
+ },
+ "2027-01-26-5pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-27-5pm.jpg": {
+  "words": 17,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-28-5pm.jpg": {
+  "words": 23,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1338.953125,
+  "arLines": 5,
+  "fontsOK": true
+ },
+ "2027-01-29-5pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1230.96875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-01-30-5pm.jpg": {
+  "words": 7,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-01-31-5pm.jpg": {
+  "words": 14,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-02-01-5pm.jpg": {
+  "words": 26,
+  "fits": true,
+  "af": 58,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1198.1875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-02-5pm.jpg": {
+  "words": 21,
+  "fits": true,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.64,
+  "bottom": 1246.8125,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-03-5pm.jpg": {
+  "words": 18,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-02-04-5pm.jpg": {
+  "words": 12,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 1122.171875,
+  "arLines": 3,
+  "fontsOK": true
+ },
+ "2027-02-05-5pm.jpg": {
+  "words": 25,
+  "fits": true,
+  "af": 58,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1198.1875,
+  "arLines": 4,
+  "fontsOK": true
+ },
+ "2027-02-06-5pm.jpg": {
+  "words": 6,
+  "fits": true,
+  "af": 64,
+  "ef": 32,
+  "lh": 1.7,
+  "bottom": 971.78125,
+  "arLines": 2,
+  "fontsOK": true
+ },
+ "2027-02-07-5pm.jpg": {
+  "words": 21,
+  "fits": false,
+  "af": 64,
+  "ef": 30,
+  "lh": 1.6,
+  "bottom": 1299.953125,
+  "arLines": 5,
+  "fontsOK": true
+ }
+}
