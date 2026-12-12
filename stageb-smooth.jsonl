@@ -1,0 +1,98 @@
+{"file": "batch/dec-fix/reel-fix-155.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.241, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-118.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.135, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/dec-fix/reel-fix-140.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.086, "held_frames": 0, "frames": 702, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-122.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.106, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-120.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.244, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-124.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 2.141, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-126.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.105, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-128.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.241, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-130.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.241, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-156.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.203, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-157.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.088, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-158.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.1, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-160.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.106, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-159.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.241, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-125.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/dec-reels/reel-duaa-161.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 5.292, "held_frames": 1, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-123.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.241, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-129.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-127.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.239, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-143.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-145.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-144.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-146.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.06, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-147.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-148.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-149.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.139, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-150.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-151.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-152.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.242, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/fb-dec/reel-153.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/fb-dec/reel-154.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.0, "pass": true}
+{"file": "batch/friday/friday-2026-12-18.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.23, "held_frames": 2, "frames": 707, "pass": true}
+{"file": "batch/friday/friday-2026-12-25.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.22, "held_frames": 0, "frames": 707, "pass": true}
+{"file": "batch/friday/friday-2027-01-01.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.105, "held_frames": 0, "frames": 707, "pass": true}
+{"file": "batch/m2-motion/m2reel-201.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.309, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-233.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.2, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-231.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.245, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-234.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.143, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-236.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.113, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-237.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.242, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-239.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.242, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/m2-motion/m2reel-242.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.125, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-240.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.216, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-245.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.254, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-248.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.074, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-243.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.255, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-276.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.087, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-249.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.255, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-251.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.256, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/m2-motion/m2reel-278.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.207, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-279.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.254, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-281.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.244, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-282.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.071, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-284.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.305, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-285.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.257, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-287.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.244, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-290.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.105, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-288.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.192, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/m2-motion/m2reel-311.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.104, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-313.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.077, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-312.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.256, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-315.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.121, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-314.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.244, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-316.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.271, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-317.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 1.141, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-318.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.204, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-319.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.366, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-320.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.256, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-321.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.084, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-322.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.204, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-323.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.109, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-324.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.203, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-325.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.087, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-327.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.1, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-326.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.203, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-328.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.245, "held_frames": 0, "frames": 390, "pass": true}
+{"file": "batch/m2-motion/m2reel-329.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.124, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-330.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.257, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-341.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.215, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-343.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.09, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-342.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.201, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-344.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.255, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-345.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.206, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-346.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.24, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-347.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.033, "pass": true}
+{"file": "batch/m2-motion/m2reel-348.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.242, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-349.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.174, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-350.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.202, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-351.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.1, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-352.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.256, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-353.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.076, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-354.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.243, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-355.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.119, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-356.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.242, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-357.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 1.138, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-358.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.256, "held_frames": 0, "frames": 389, "pass": true}
+{"file": "batch/m2-motion/m2reel-359.mp4", "fails": [], "notes": ["background nearly still: stutter not measurable (motion check is separate)"], "fps": "30/1", "motion_med": 0.032, "pass": true}
+{"file": "batch/m2-motion/m2reel-360.mp4", "fails": [], "notes": [], "fps": "30/1", "motion_med": 0.244, "held_frames": 0, "frames": 389, "pass": true}
