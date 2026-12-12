@@ -1,0 +1,32 @@
+[
+ {
+  "file": "dec-reels/reel-duaa-128.mp4",
+  "fails": [],
+  "notes": [],
+  "lufs_bed": -35.1,
+  "true_peak": -17.8,
+  "low_share": 0.0041,
+  "flatness": 0.612,
+  "peak_prominence": 2.0,
+  "bed_guess": "08-bahr-calm-sea",
+  "bed_match": 0.996,
+  "fade_in_db": -20.0,
+  "fade_out_db": -26.3,
+  "pass": true
+ },
+ {
+  "file": "fb-dec/reel-149.mp4",
+  "fails": [],
+  "notes": [],
+  "lufs_bed": -34.1,
+  "true_peak": -23.4,
+  "low_share": 0.0,
+  "flatness": 0.341,
+  "peak_prominence": 1.9,
+  "bed_guess": "04-nasim-soft-wind",
+  "bed_match": 0.982,
+  "fade_in_db": -16.4,
+  "fade_out_db": -22.1,
+  "pass": true
+ }
+]
